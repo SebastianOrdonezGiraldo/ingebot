@@ -1,0 +1,268 @@
+{
+  "rootId": "d_root",
+  "nodes": [
+    {
+      "id": "d_root",
+      "type": "decision",
+      "text": "¿La consulta es sobre temas académicos?",
+      "rule": "isAcademic",
+      "yes": "d_acad_1",
+      "no": "d_macro_proc"
+    },
+    {
+      "id": "d_macro_proc",
+      "type": "decision",
+      "text": "¿La consulta corresponde a un trámite institucional?",
+      "rule": "isProcedure",
+      "yes": "d_proc_1",
+      "no": "d_macro_ti"
+    },
+    {
+      "id": "d_macro_ti",
+      "type": "decision",
+      "text": "¿La consulta es de soporte tecnológico?",
+      "rule": "isITSupport",
+      "yes": "d_ti_1",
+      "no": "a_routing_general"
+    },
+
+    {
+      "id": "d_acad_1",
+      "type": "decision",
+      "text": "¿Menciona calendario académico?",
+      "rule": "mentionsCalendar",
+      "yes": "a_acad_calendar",
+      "no": "d_acad_2"
+    },
+    {
+      "id": "d_acad_2",
+      "type": "decision",
+      "text": "¿Menciona horarios o programación?",
+      "rule": "mentionsSchedule",
+      "yes": "a_acad_schedule",
+      "no": "d_acad_3"
+    },
+    {
+      "id": "d_acad_3",
+      "type": "decision",
+      "text": "¿Menciona asignaturas o materias?",
+      "rule": "mentionsSubjects",
+      "yes": "a_acad_subjects",
+      "no": "d_acad_4"
+    },
+    {
+      "id": "d_acad_4",
+      "type": "decision",
+      "text": "¿Menciona matrícula académica?",
+      "rule": "mentionsEnrollment",
+      "yes": "a_acad_enroll_info",
+      "no": "a_acad_general"
+    },
+
+    {
+      "id": "d_proc_1",
+      "type": "decision",
+      "text": "¿Solicita información de matrícula?",
+      "rule": "mentionsEnrollment",
+      "yes": "a_proc_enrollment",
+      "no": "d_proc_2"
+    },
+    {
+      "id": "d_proc_2",
+      "type": "decision",
+      "text": "¿Solicita retiro o cancelación?",
+      "rule": "mentionsWithdrawal",
+      "yes": "a_proc_withdrawal",
+      "no": "d_proc_3"
+    },
+    {
+      "id": "d_proc_3",
+      "type": "decision",
+      "text": "¿Solicita certificados?",
+      "rule": "mentionsCertificates",
+      "yes": "a_proc_certificates",
+      "no": "d_proc_4"
+    },
+    {
+      "id": "d_proc_4",
+      "type": "decision",
+      "text": "¿La consulta menciona calendario de trámites?",
+      "rule": "mentionsCalendar",
+      "yes": "a_proc_deadline_contact",
+      "no": "a_proc_general"
+    },
+
+    {
+      "id": "d_ti_1",
+      "type": "decision",
+      "text": "¿Menciona acceso al LMS o aula virtual?",
+      "rule": "mentionsLMS",
+      "yes": "a_ti_lms",
+      "no": "d_ti_2"
+    },
+    {
+      "id": "d_ti_2",
+      "type": "decision",
+      "text": "¿Menciona red WiFi institucional?",
+      "rule": "mentionsWifi",
+      "yes": "a_ti_wifi",
+      "no": "d_ti_3"
+    },
+    {
+      "id": "d_ti_3",
+      "type": "decision",
+      "text": "¿Menciona correo institucional?",
+      "rule": "mentionsEmail",
+      "yes": "a_ti_email",
+      "no": "a_ti_general"
+    },
+
+    {
+      "id": "a_routing_general",
+      "type": "answer",
+      "text": "No pude clasificar la consulta en Académico, Trámites o TI. Te conecto con orientación general.",
+      "handoff": "Oficina de Registro",
+      "useRag": false
+    },
+
+    {
+      "id": "a_acad_calendar",
+      "type": "answer",
+      "text": "Puedes consultar el calendario académico institucional en el portal oficial.",
+      "links": [
+        "https://humboldt.edu/calendario-academico"
+      ],
+      "handoff": "Secretaría Académica",
+      "useRag": false
+    },
+    {
+      "id": "a_acad_schedule",
+      "type": "answer",
+      "text": "Para horarios de clases, revisa tu módulo académico y verifica tu programa.",
+      "links": [
+        "https://humboldt.edu/horarios"
+      ],
+      "handoff": "Secretaría Académica",
+      "useRag": false
+    },
+    {
+      "id": "a_acad_subjects",
+      "type": "answer",
+      "text": "La oferta de asignaturas puede variar por programa y nivel. Consulta el catálogo institucional.",
+      "links": [
+        "https://humboldt.edu/asignaturas"
+      ],
+      "handoff": "Secretaría Académica",
+      "useRag": false
+    },
+    {
+      "id": "a_acad_enroll_info",
+      "type": "answer",
+      "text": "Puedo orientarte sobre requisitos generales de matrícula académica según tu situación.",
+      "handoff": "Secretaría Académica",
+      "useRag": true
+    },
+    {
+      "id": "a_acad_general",
+      "type": "answer",
+      "text": "Para temas académicos generales, te recomiendo iniciar por la guía de estudiantes.",
+      "links": [
+        "https://humboldt.edu/vida-academica"
+      ],
+      "handoff": "Secretaría Académica",
+      "useRag": false
+    },
+
+    {
+      "id": "a_proc_enrollment",
+      "type": "answer",
+      "text": "Te puedo guiar con información general del trámite de matrícula y rutas de atención.",
+      "links": [
+        "https://humboldt.edu/tramites/matricula"
+      ],
+      "handoff": "Oficina de Registro",
+      "useRag": true
+    },
+    {
+      "id": "a_proc_withdrawal",
+      "type": "answer",
+      "text": "Puedo ayudarte con orientación general para solicitudes de retiro o cancelación.",
+      "links": [
+        "https://humboldt.edu/tramites/retiro"
+      ],
+      "handoff": "Oficina de Registro",
+      "useRag": true
+    },
+    {
+      "id": "a_proc_certificates",
+      "type": "answer",
+      "text": "Puedo indicarte la ruta general para solicitar certificados institucionales.",
+      "links": [
+        "https://humboldt.edu/tramites/certificados"
+      ],
+      "handoff": "Oficina de Registro",
+      "useRag": true
+    },
+    {
+      "id": "a_proc_deadline_contact",
+      "type": "answer",
+      "text": "Para ventanas y cortes de trámites, revisa el calendario institucional y canales oficiales.",
+      "links": [
+        "https://humboldt.edu/tramites/calendario"
+      ],
+      "handoff": "Oficina de Registro",
+      "useRag": false
+    },
+    {
+      "id": "a_proc_general",
+      "type": "answer",
+      "text": "Si tu trámite no está listado, te remito a la mesa de orientación administrativa.",
+      "links": [
+        "https://humboldt.edu/tramites"
+      ],
+      "handoff": "Oficina de Registro",
+      "useRag": false
+    },
+
+    {
+      "id": "a_ti_lms",
+      "type": "answer",
+      "text": "Puedo orientarte con acceso, navegación y problemas comunes del LMS institucional.",
+      "links": [
+        "https://humboldt.edu/ti/lms"
+      ],
+      "handoff": "Mesa de Ayuda TI",
+      "useRag": true
+    },
+    {
+      "id": "a_ti_wifi",
+      "type": "answer",
+      "text": "Para conexión a WiFi institucional, revisa la guía rápida de acceso y soporte.",
+      "links": [
+        "https://humboldt.edu/ti/wifi"
+      ],
+      "handoff": "Mesa de Ayuda TI",
+      "useRag": false
+    },
+    {
+      "id": "a_ti_email",
+      "type": "answer",
+      "text": "Para correo institucional, consulta activación, recuperación y configuración básica.",
+      "links": [
+        "https://humboldt.edu/ti/correo"
+      ],
+      "handoff": "Mesa de Ayuda TI",
+      "useRag": false
+    },
+    {
+      "id": "a_ti_general",
+      "type": "answer",
+      "text": "Para incidencias tecnológicas generales, te canalizo con soporte institucional.",
+      "links": [
+        "https://humboldt.edu/ti/soporte"
+      ],
+      "handoff": "Mesa de Ayuda TI",
+      "useRag": false
+    }
+  ]
+}
