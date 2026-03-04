@@ -121,6 +121,9 @@
       "id": "a_routing_general",
       "type": "answer",
       "text": "No pude clasificar la consulta en Académico, Trámites o TI. Te conecto con orientación general.",
+      "links": [
+        "https://unihumboldt.edu.co/es/nuestra-u/directorio-telefonico"
+      ],
       "handoff": "Oficina de Registro",
       "useRag": false
     },
@@ -130,7 +133,7 @@
       "type": "answer",
       "text": "Puedes consultar el calendario académico institucional en el portal oficial.",
       "links": [
-        "https://humboldt.edu/calendario-academico"
+        "https://unihumboldt.edu.co"
       ],
       "handoff": "Secretaría Académica",
       "useRag": false
@@ -138,9 +141,9 @@
     {
       "id": "a_acad_schedule",
       "type": "answer",
-      "text": "Para horarios de clases, revisa tu módulo académico y verifica tu programa.",
+      "text": "Para horarios de clases, revisa tu módulo académico en el portal Q10.",
       "links": [
-        "https://humboldt.edu/horarios"
+        "https://site.q10.com/login?ReturnUrl=%2F&aplentId=e11e3821-f0d9-4e54-9e9c-f562b878c43b"
       ],
       "handoff": "Secretaría Académica",
       "useRag": false
@@ -148,9 +151,9 @@
     {
       "id": "a_acad_subjects",
       "type": "answer",
-      "text": "La oferta de asignaturas puede variar por programa y nivel. Consulta el catálogo institucional.",
+      "text": "La oferta de asignaturas puede variar por programa y nivel. Consulta el portal institucional.",
       "links": [
-        "https://humboldt.edu/asignaturas"
+        "https://unihumboldt.edu.co"
       ],
       "handoff": "Secretaría Académica",
       "useRag": false
@@ -159,15 +162,18 @@
       "id": "a_acad_enroll_info",
       "type": "answer",
       "text": "Puedo orientarte sobre requisitos generales de matrícula académica según tu situación.",
+      "links": [
+        "https://site.q10.com/login?ReturnUrl=%2F&aplentId=e11e3821-f0d9-4e54-9e9c-f562b878c43b"
+      ],
       "handoff": "Secretaría Académica",
       "useRag": true
     },
     {
       "id": "a_acad_general",
       "type": "answer",
-      "text": "Para temas académicos generales, te recomiendo iniciar por la guía de estudiantes.",
+      "text": "Para temas académicos generales, te recomiendo iniciar por el portal institucional.",
       "links": [
-        "https://humboldt.edu/vida-academica"
+        "https://unihumboldt.edu.co"
       ],
       "handoff": "Secretaría Académica",
       "useRag": false
@@ -178,7 +184,7 @@
       "type": "answer",
       "text": "Te puedo guiar con información general del trámite de matrícula y rutas de atención.",
       "links": [
-        "https://humboldt.edu/tramites/matricula"
+        "https://site.q10.com/login?ReturnUrl=%2F&aplentId=e11e3821-f0d9-4e54-9e9c-f562b878c43b"
       ],
       "handoff": "Oficina de Registro",
       "useRag": true
@@ -188,7 +194,7 @@
       "type": "answer",
       "text": "Puedo ayudarte con orientación general para solicitudes de retiro o cancelación.",
       "links": [
-        "https://humboldt.edu/tramites/retiro"
+        "https://unihumboldt.edu.co/es/nuestra-u/directorio-telefonico"
       ],
       "handoff": "Oficina de Registro",
       "useRag": true
@@ -198,7 +204,7 @@
       "type": "answer",
       "text": "Puedo indicarte la ruta general para solicitar certificados institucionales.",
       "links": [
-        "https://humboldt.edu/tramites/certificados"
+        "https://181.143.248.187/digitalizacion/default2.cshtml"
       ],
       "handoff": "Oficina de Registro",
       "useRag": true
@@ -208,7 +214,7 @@
       "type": "answer",
       "text": "Para ventanas y cortes de trámites, revisa el calendario institucional y canales oficiales.",
       "links": [
-        "https://humboldt.edu/tramites/calendario"
+        "https://unihumboldt.edu.co"
       ],
       "handoff": "Oficina de Registro",
       "useRag": false
@@ -218,7 +224,7 @@
       "type": "answer",
       "text": "Si tu trámite no está listado, te remito a la mesa de orientación administrativa.",
       "links": [
-        "https://humboldt.edu/tramites"
+        "https://unihumboldt.edu.co/es/nuestra-u/directorio-telefonico"
       ],
       "handoff": "Oficina de Registro",
       "useRag": false
@@ -227,9 +233,9 @@
     {
       "id": "a_ti_lms",
       "type": "answer",
-      "text": "Puedo orientarte con acceso, navegación y problemas comunes del LMS institucional.",
+      "text": "Puedo orientarte con acceso, navegación y problemas comunes del aula virtual institucional.",
       "links": [
-        "https://humboldt.edu/ti/lms"
+        "https://virtual.unihumboldt.edu.co/"
       ],
       "handoff": "Mesa de Ayuda TI",
       "useRag": true
@@ -239,7 +245,7 @@
       "type": "answer",
       "text": "Para conexión a WiFi institucional, revisa la guía rápida de acceso y soporte.",
       "links": [
-        "https://humboldt.edu/ti/wifi"
+        "https://unihumboldt.edu.co/es/nuestra-u/directorio-telefonico"
       ],
       "handoff": "Mesa de Ayuda TI",
       "useRag": false
@@ -247,9 +253,9 @@
     {
       "id": "a_ti_email",
       "type": "answer",
-      "text": "Para correo institucional, consulta activación, recuperación y configuración básica.",
+      "text": "Para correo institucional, consulta activación, recuperación y configuración en el Portal CUE.",
       "links": [
-        "https://humboldt.edu/ti/correo"
+        "https://181.143.248.187/digitalizacion/default2.cshtml"
       ],
       "handoff": "Mesa de Ayuda TI",
       "useRag": false
@@ -259,7 +265,7 @@
       "type": "answer",
       "text": "Para incidencias tecnológicas generales, te canalizo con soporte institucional.",
       "links": [
-        "https://humboldt.edu/ti/soporte"
+        "https://unihumboldt.edu.co/es/nuestra-u/directorio-telefonico"
       ],
       "handoff": "Mesa de Ayuda TI",
       "useRag": false
